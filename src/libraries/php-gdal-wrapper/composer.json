@@ -1,0 +1,20 @@
+{
+    "name": "geo6/php-gdal-wrapper",
+    "description": "PHP Library to use GDAL functions",
+    "type": "library",
+    "license": "GPL-3.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Geo6\\GDAL\\": "."
+        }
+    },
+    "authors": [
+        {
+            "name": "Jonathan Beliën",
+            "email": "jbe@geo6.be"
+        }
+    ],
+    "require": {
+        "symfony/process": "^5.0"
+    }
+}

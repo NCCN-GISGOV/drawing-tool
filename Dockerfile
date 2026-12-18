@@ -19,6 +19,7 @@ WORKDIR /app
 
 # Install Composer dependencies
 COPY src/composer.json src/composer.lock .
+COPY src/libraries ./libraries
 RUN composer install --no-progress --no-dev --no-scripts --no-autoloader
 
 # Copy application files
