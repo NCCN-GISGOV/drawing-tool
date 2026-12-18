@@ -1,26 +1,18 @@
 services:
-  web:
-    image: dhi.io/caddy:2
-    volumes:
-      - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - ./src/:/var/www/html
-    ports:
-      - "8080:80"
-      - "8443:443"
-      - "8443:443/udp"
-    depends_on:
-      - app
-
   app:
     build:
       context: .
       dockerfile: Dockerfile
     volumes:
-      - ./src/:/var/www/html
+      - ./src/config.yml:/app/config.yml
+    ports:
+      - "8080:80"
+      - "8443:443"
+      - "8443:443/udp"
 
   db:
-    image: dhi.io/postgres:18-alpine3.23
+    image: postgis/postgis:19-3.7-alpine
     environment:
-      POSTGRES_DB: wapiti
-      POSTGRES_USER: wapiti
-      POSTGRES_PASSWORD: wapiti
+      POSTGRES_DB: drawing-tool
+      POSTGRES_USER: drawing-tool
+      POSTGRES_PASSWORD: drawing-tool
