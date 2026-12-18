@@ -1,4 +1,4 @@
-FROM dunglas/frankenphp:php8.5-alpine
+FROM dunglas/frankenphp:php8.6-alpine
 
 # Install required system packages
 RUN apk add --no-cache gdal-tools libkml-dev
