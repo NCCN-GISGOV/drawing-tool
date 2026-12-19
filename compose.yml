@@ -11,7 +11,7 @@ services:
       - "8443:443/udp"
 
   db:
-    image: postgis/postgis:19-3.7-alpine
+    image: docker.io/postgis/postgis:19-3.7-alpine
     environment:
       POSTGRES_DB: drawing-tool
       POSTGRES_USER: drawing-tool
