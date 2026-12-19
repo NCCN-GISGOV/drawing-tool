@@ -1,0 +1,18 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./src/config.yml:/app/config.yml
+    ports:
+      - "8080:80"
+      - "8443:443"
+      - "8443:443/udp"
+
+  db:
+    image: docker.io/postgis/postgis:19-3.7-alpine
+    environment:
+      POSTGRES_DB: drawing-tool
+      POSTGRES_USER: drawing-tool
+      POSTGRES_PASSWORD: drawing-tool
