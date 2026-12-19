@@ -1,6 +1,8 @@
-.cache/
+.parcel-cache/
 .vscode/
 node_modules/
+public/*.css
+public/*.js
 vendor/
 config.yml
 hosts.yml

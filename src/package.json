@@ -2,14 +2,17 @@
   "name": "drawing-tool",
   "private": true,
   "scripts": {
-    "watch": "parcel watch --out-dir=public/ --out-file=drawing-tool.js resources/js/index.js",
-    "build": "parcel build --out-dir=public/ --out-file=drawing-tool.js --no-source-maps resources/js/index.js"
+    "build": "parcel build --dist-dir=public/ --no-source-maps resources/js/index.js"
   },
   "devDependencies": {
-    "parcel-bundler": "^1.12.5",
-    "sass": "^1.38.2"
+    "@parcel/transformer-sass": "^2.16.4",
+    "parcel": "^2.16.4",
+    "sass": "^1.109.0"
   },
   "dependencies": {
-    "ol": "6.5.0"
+    "ol": "^6.15.1"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
   }
 }

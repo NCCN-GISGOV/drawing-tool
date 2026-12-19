@@ -2,7 +2,7 @@
 <html>
     <head>
         <title>Drawing Tool</title>
-        <link rel="stylesheet" href="./drawing-tool.css" type="text/css">
+        <link rel="stylesheet" href="./index.css" type="text/css">
     </head>
     <body>
         <div id="loader-wrapper">
@@ -96,7 +96,7 @@ foreach ($provinces->features as $p) {
                 </div>
             </div>
         </div>
-        <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha256-3edrmyuQ0w65f8gfBsqowzjJe2iM6n0nKciPUp8y+7E=" crossorigin="anonymous"></script>
-        <script src="./drawing-tool.js"></script>
+        <script src="https://code.jquery.com/jquery-3.8.0.slim.min.js" integrity="sha256-Gf0++ZaD56C3iTp9FqF7KVdlUXXa/iTYVD7MbCDP+eA=" crossorigin="anonymous"></script>
+        <script src="./index.js"></script>
     </body>
 </html>
